@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy | Homelab Backup</title>
+<style>:root{color-scheme:light dark;font-family:system-ui,sans-serif;line-height:1.65}body{max-width:760px;margin:0 auto;padding:3rem 1.25rem}header{border-bottom:1px solid #8886;padding-bottom:1rem;margin-bottom:2rem}h1{font-size:2rem;line-height:1.2}h2{font-size:1.2rem;margin-top:2rem}a{color:inherit;text-underline-offset:3px}nav{display:flex;gap:1.5rem;flex-wrap:wrap}footer{border-top:1px solid #8886;margin-top:3rem;padding-top:1rem;font-size:.9rem}</style>
+</head>
+<body>
+<header><strong>Homelab Backup</strong><nav aria-label="Main navigation"><a href="./">Home</a><a href="privacy.html">Privacy policy</a></nav></header>
+<main><h1>Privacy policy</h1>
+<p>Last updated: December 17, 2026.</p>
+<p>This policy describes the personal Homelab Backup integration, operated exclusively for its owner's own backups, and its static public documentation website.</p>
+<h2>Google user data accessed and purpose</h2>
+<p>Rclone uses OAuth 2.0 to access Google Drive within the permissions granted by the account owner. Depending on the authorized scope, these permissions may allow access to files and folders beyond the backup repository. The intended use is to list, upload, download, verify and remove backup repository objects and associated file metadata as needed for backup, restoration and retention. OAuth tokens are used to authenticate requests to Google Drive.</p>
+<h2>Storage, protection and sharing</h2>
+<p>Restic encrypts backup repository contents before transfer. Backup objects are stored in the owner's Google Drive account. Rclone's OAuth configuration and tokens are stored in its local configuration, not in this public website or documentation repository. The integration is intended solely for personal backup operations; Google user data is not sold, used for advertising, or shared with unrelated third parties. Google processes data as the storage and authentication provider. No third-party AI processing of Google user data is part of this integration.</p>
+<h2>Retention and deletion</h2>
+<p>Backup objects are retained according to the owner's backup retention decisions. The owner can remove snapshots through Restic's retention and pruning operations or delete the repository through Google Drive when no longer needed. Revoking OAuth access does not itself delete stored backups. Local OAuth configuration can be removed when the integration is discontinued.</p>
+<h2>Control and revocation</h2>
+<p>The owner can review or revoke the integration's access in <a href="https://myaccount.google.com/connections">Google Account connections</a>. Google data accessed through this integration is used in accordance with the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements where applicable.</p>
+<h2>Website and contact</h2>
+<p>This website has no sign-in forms, trackers, analytics scripts, cookies set by the page, or data collection forms. GitHub Pages hosts the public documentation and may process ordinary website access information under its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>.</p>
+<p>Questions about this project may be directed to its owner through the <a href="https://github.com/AwareJooJ/homelab-oauth">public GitHub repository</a>. Never disclose private backup data, OAuth tokens or credentials in public communications.</p></main>
+<footer>Independent personal project. Not affiliated with Google, Restic or Rclone.</footer>
+</body>
+</html>
